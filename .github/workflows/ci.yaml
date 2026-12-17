@@ -4,7 +4,7 @@ on:
   push:
     branches: ["main"]
     paths:
-      - "app/**"
+      - "webapp/app/**"
       - ".github/workflows/ci.yaml"
 
   workflow_dispatch: {}
